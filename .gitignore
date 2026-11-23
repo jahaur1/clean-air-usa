@@ -1,0 +1,15 @@
+data/*
+!data/.gitkeep
+run/
+their_protocol/windows/
+scratch/
+catboost_info/
+__pycache__/
+*.pyc
+*.csv
+*.pt
+*.pth
+*.log
+.env
+*.pem
+*.key

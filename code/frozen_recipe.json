@@ -1,0 +1,61 @@
+{
+  "version": "v4_2.444126",
+  "public_lb_mae": 2.444126,
+  "blend_weights": {
+    "xgb_recursive": 0.35,
+    "lgbm_recursive": 0.35,
+    "lgbm_direct": 0.10,
+    "xgb_direct": 0.10,
+    "site_weather_tcn": 0.10
+  },
+  "clip_lower_zero": true,
+  "round_decimals": 4,
+  "seed": 2026,
+  "lightgbm": {
+    "objective": "regression_l1",
+    "n_estimators": 650,
+    "learning_rate": 0.0759032377868884,
+    "num_leaves": 93,
+    "min_child_samples": 140,
+    "subsample": 0.9016530928086575,
+    "colsample_bytree": 0.9948824523717097,
+    "reg_lambda": 7.7126454921262635,
+    "reg_alpha": 1.5556347329819848,
+    "random_state": 2026,
+    "bagging_seed": 2026,
+    "feature_fraction_seed": 2026,
+    "data_random_seed": 2026,
+    "n_jobs": -1
+  },
+  "xgboost": {
+    "objective": "reg:absoluteerror",
+    "n_estimators": 700,
+    "learning_rate": 0.04,
+    "max_depth": 7,
+    "min_child_weight": 80,
+    "subsample": 0.85,
+    "colsample_bytree": 0.85,
+    "reg_lambda": 5.0,
+    "reg_alpha": 1.0,
+    "random_state": 2026
+  },
+  "site_weather_tcn": {
+    "context": 60,
+    "channels": 16,
+    "dilations": [1, 2, 4, 8, 16],
+    "dropout": 0.1,
+    "epochs": 60,
+    "batch_size": 4096,
+    "loss": "l1",
+    "optimizer": "AdamW",
+    "learning_rate": 0.001,
+    "weight_decay": 0.0003,
+    "seed_offset": 21
+  },
+  "windows": {
+    "W1": ["2024-06-30", "2024-07-01", "2024-09-30"],
+    "W2": ["2024-09-30", "2024-10-01", "2024-12-31"],
+    "W3": ["2024-12-31", "2025-01-01", "2025-03-31"],
+    "AprDec": ["2024-03-31", "2024-04-01", "2024-12-31"]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  ".gitignore": "46abb40ca5e18dba034d58dc5685a2dc9ac06ed47afaf33f61d1d04a5d21ba84",
+  "README.md": "1a25ee03e1ef530cbd481618ea0a85fb4e1e729d4a150ddf781e5b91b1b11176",
+  "REPORT.md": "e2312dda13f070a04bed86c70c9bc601aab1adb03a6bc44e15a2d4c3542f29f8",
+  "code/environment.json": "69bb9cc7d2109cb1402d1693aa9ec57942bd6c8e11adc5aac2e938e16fed4eaa",
+  "code/frozen_recipe.json": "8ed590eb29a83c02d38421aa051317081388889a242d285569376e0ade677894",
+  "code/reproduce_submission.py": "18c34bc94f8a9c6e105829aceb7eb00197d4924dec17852758adf774a5c055cc",
+  "code/requirements.txt": "a678ed6c75b6d76f0ed9e294167162e3bf140eb7c3ab223d347a4ea64ef92a78",
+  "code/v4_pipeline.py": "aede3a89cab82dd9b993a215843d75c0481937eea2dde6d4903b7ae44a33dbef",
+  "code/validate_windows.py": "d6208b9775000ec5d20d9458e64a84331067f58ecb53508d4c4694589d451057",
+  "data/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
